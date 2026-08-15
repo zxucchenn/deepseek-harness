@@ -1,0 +1,2311 @@
+[
+  {
+    "name": "@0xsline/dsh-spotlight",
+    "description": "Keyboard-first command palette for the DSH Web UI.",
+    "author": "0xsline",
+    "repository": "https://github.com/0xsline/dsh-spotlight",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.0.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@akslcw/dsh-negative-ledger",
+    "description": "Evidence-bound negative-knowledge ledger: persists disproven paths (command_failed, file_missing) with their outcome and precondition evidence, then warns or blocks repeat attempts until the evidence changes.",
+    "author": "akslcw",
+    "repository": "https://github.com/akslcw/dsh-negative-ledger",
+    "license": "MIT",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@anionex/dsh-computer-use",
+    "description": "Accessibility-first macOS computer use: fresh observations, stale-state rejection, scoped permissions, and safe input.",
+    "author": "Anionex",
+    "repository": "https://github.com/Anionex/dsh-computer-use",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@anionex/dsh-turn-rewind",
+    "description": "Rewind conversation and workspace state, powered by a persistent Change Ledger.",
+    "author": "Anionex",
+    "repository": "https://github.com/Anionex/dsh-turn-rewind",
+    "license": "BSD-3-Clause",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@anionex/dsh-vision-toolkit",
+    "description": "Vision tasks for text-only models: intent-aware image Q&A, long-screenshot OCR, UI reproduction, grounding, and pixel diff.",
+    "author": "Anionex",
+    "repository": "https://github.com/Anionex/dsh-vision-toolkit",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.7": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@anweat/dsh-browser",
+    "description": "Self-contained browser runtime: Playwright (chromium) + OpenCLI as plugin-local dependencies (global reuse fallback), exposes a `browser` service and 9 interactive browser tools.",
+    "author": "anweat",
+    "repository": "https://github.com/anweat/dsh-browser",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.3": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@deepseek-harness-tui/dsh-tui",
+    "description": "Claude Code-style full-screen terminal UI: pixel-whale header, live status line, and streaming thought expansion.",
+    "author": "ccch1mneyyy",
+    "repository": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.6.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@dhicoc/dsh-reverse-skill",
+    "description": "Complete reverse-skill pack (85 SKILL.md) as a DeepSeek Harness Cordis plugin: reverse engineering, authorized pentesting and security-research skill router.",
+    "author": "dhicoc",
+    "repository": "https://github.com/dhicoc/dsh-reverse-skill",
+    "license": "MIT",
+    "categories": [
+      "skill"
+    ],
+    "versions": {
+      "1.0.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@dhicoc/dsh-wuyun-liuqi",
+    "description": "Complete wuyun-liuqi (five-evolutions-six-qi / 五运六气) Traditional Chinese Medicine skill pack as a DeepSeek Harness Cordis plugin: annual and guest-qi calculation, clinical pattern differentiation, and pathogenesis reasoning.",
+    "author": "dhicoc",
+    "repository": "https://github.com/dhicoc/dsh-wuyun-liuqi",
+    "license": "MIT",
+    "categories": [
+      "skill"
+    ],
+    "versions": {
+      "1.0.4": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@dingyi222666/dsh-focus-chat",
+    "description": "A \"focus chat\" minimal view that shows only final outputs.",
+    "author": "dingyi222666",
+    "repository": "https://github.com/dingyi222666/dsh-focus-chat",
+    "license": "BSD-3-Clause",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.4": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@dingyi222666/dsh-session-notification",
+    "description": "Notifications for four session states, with browser alerts and prompts.",
+    "author": "dingyi222666",
+    "repository": "https://github.com/dingyi222666/dsh-session-notification",
+    "license": "BSD-3-Clause",
+    "categories": [
+      "notification"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@eqman00003/knowlp-rag",
+    "description": "Dual knowledge-graph RAG for Markdown notes: prerequisite + similarity graphs (P/S-Agent traversal), paragraph chunking, n-gram/embedding hybrid search, and an explicit weight feedback loop — via MCP.",
+    "author": "wly8691-jpg",
+    "repository": "https://github.com/wly8691-jpg/knowlp-rag",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "3.0.5": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@fakechris/dsh-track",
+    "description": "Embedded task management engine: decision-point protocol, idea capture wall, Linear-style issue store.",
+    "author": "fakechris",
+    "repository": "https://github.com/fakechris/dsh-track",
+    "categories": [
+      "workflow"
+    ],
+    "versions": {
+      "0.5.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@furongjun1999/dsh-memory",
+    "description": "Multi-agent spatiotemporal memory graph with cross-session persistence and importance-gated recall.",
+    "author": "FuRongJun-1999",
+    "repository": "https://github.com/FuRongJun-1999/dsh-memory",
+    "license": "MIT",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.2.6": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@huanlin/dsh-plugin-d399",
+    "description": "Pops up a mini-game menu (wordle, match-3, extensible) while the model generates.",
+    "author": "HuanLinOTO",
+    "repository": "https://github.com/HuanLinOTO/dsh-plugin-d399",
+    "license": "AGPL-3.0",
+    "categories": [
+      "fun"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@huanlin/dsh-plugin-mineru",
+    "description": "Expose MineRU document parsing tools to the model.",
+    "author": "HuanLinOTO",
+    "repository": "https://github.com/HuanLinOTO/dsh-plugin-mineru",
+    "license": "AGPL-3.0",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.2.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@huiliyi37/dsh-tianshu-tui",
+    "description": "A terminal UI (TUI) for DeepSeek Harness.",
+    "author": "huiliyi37",
+    "repository": "https://github.com/huiliyi37/dsh-tianshu-tui",
+    "license": "Apache-2.0",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.2-rc.7": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@jeremy9682/dsh-skill-pack",
+    "description": "11 shareable workflow skills (handoff, triage, to-spec, to-tickets, wayfinder, teach, wait-what, dsh-mode-routing, ask-matt, overnight-execution, full-throttle) as an installable skill pack.",
+    "author": "jeremy9682",
+    "repository": "https://github.com/jeremy9682/dsh-skill-pack",
+    "license": "MIT",
+    "categories": [
+      "skill"
+    ],
+    "versions": {
+      "0.2.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@jhp830901/dsh-codebase-memory",
+    "description": "Code knowledge graph bridge for codebase-memory-mcp: semantic symbol search (BM25), source snippets, architecture overview with Leiden communities, call/data-flow/cross-service traces, graph-augmented grep.",
+    "author": "jiayan-xu",
+    "repository": "https://github.com/jiayan-xu/dsh-codebase-memory",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@jhp830901/dsh-memoria",
+    "description": "Vector + graph memory backend: observe/remember/search/recall tools against a local memoria server, fusing HNSW semantic recall, FTS5 keyword search, and knowledge-graph signals via RRF ranking, with automatic turn-end persistence and per-agent namespace isolation.",
+    "author": "jiayan-xu",
+    "repository": "https://github.com/jiayan-xu/dsh-memoria",
+    "license": "BSD-3-Clause",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.2.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@jhp830901/dsh-memoria-extra",
+    "description": "Advanced memoria tools: session context injection (profile + recall), recent decisions, health report, namespace allowlist, memory relation graph, and entity search; companion to dsh-memoria.",
+    "author": "jiayan-xu",
+    "repository": "https://github.com/jiayan-xu/dsh-memoria-extra",
+    "license": "MIT",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@jhp830901/dsh-nuphus-mcp",
+    "description": "Desktop and browser automation bridge (36 tools): window/screen/mouse/keyboard control with PaddleOCR element perception, Chrome CDP browsing with accessibility snapshots.",
+    "author": "jiayan-xu",
+    "repository": "https://github.com/jiayan-xu/dsh-nuphus-mcp",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@jhp830901/dsh-ocr-review",
+    "description": "Local AI code-review gate: review a workspace/branch/commit diff via the managed ocr.js, returning structured findings with token stats; gate mode fails on findings.",
+    "author": "jiayan-xu",
+    "repository": "https://github.com/jiayan-xu/dsh-ocr-review",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@lemcae/dsh-balance",
+    "description": "DeepSeek account balance and current-session spend estimate in a top-bar chip and settings card, with pause-aware auto-refresh, an editable official price table, a `deepseek_balance` model tool, and a bilingual UI.",
+    "author": "LemCAE",
+    "repository": "https://github.com/LemCAE/dsh-balance",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.5": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@linenxi-ctrl/dsh-vision",
+    "description": "External vision plugin for DeepSeek Harness: whale-button config panel, image recognition with auto-reply, and agent screenshot/recognize tools.",
+    "author": "linenxi-ctrl",
+    "repository": "https://github.com/linenxi-ctrl/dsh-vision",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.2.6": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@liustack/modlens",
+    "description": "Vision bridge for text-only models: paste an image, get structured JSON evidence (OCR, layout, semantics).",
+    "author": "liustack",
+    "repository": "https://github.com/liustack/modlens",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "3.16.7": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@liustack/modsearch",
+    "description": "Web search bridge for text-only agents: ask the web or X, get structured JSON evidence (search, fetch, citations).",
+    "author": "liustack",
+    "repository": "https://github.com/liustack/modsearch",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "5.4.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@luzhengyangtx/dsh-telegram-duty",
+    "description": "Telegram duty gateway: phone-message task loop on a dedicated duty session, global approval forwarding while on duty, duty/local toggle, zh/en messages.",
+    "author": "luzhengyangtx",
+    "repository": "https://github.com/luzhengyangtx/dsh-telegram-duty",
+    "license": "MIT",
+    "categories": [
+      "notification"
+    ],
+    "versions": {
+      "0.4.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@nanmicoder/dsh-agent-teams",
+    "description": "AgentTeams multi-agent teams.",
+    "author": "NanmiCoder",
+    "repository": "https://github.com/NanmiCoder/dsh-agent-teams",
+    "license": "MIT",
+    "categories": [
+      "workflow"
+    ],
+    "versions": {
+      "0.1.5": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@open-agfs/dsh-agfs",
+    "description": "File-browser web app for DSH: React frontend and REST API served by the host webserver, a /dsh-agfs command that opens at the current session workspace, and a browse_files model tool.",
+    "author": "openAGFS",
+    "repository": "https://github.com/openAGFS/dsh-agfs",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.9": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@openma/deepseek-harness-acp",
+    "description": "ACP profile plugin and standalone stdio server for using the full DSH agent from Zed and other ACP clients while sharing DSH credentials and sessions.",
+    "author": "openma-ai",
+    "repository": "https://github.com/openma-ai/deepseek-harness-acp",
+    "license": "Apache-2.0",
+    "categories": [
+      "notification"
+    ],
+    "versions": {
+      "0.4.6": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@pakiknowledge/dsh-client-ui-skin-claude",
+    "description": "Claude-style skin with a warm-black canvas, clay accent, and serif UI that follows the native light and dark themes.",
+    "author": "PAKIKNOWLEDGE",
+    "repository": "https://github.com/PAKIKNOWLEDGE/dsh-client-ui-skin-claude",
+    "license": "MIT",
+    "categories": [
+      "theme"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@picgo/dsh-plugin",
+    "description": "Upload local images and files to your image host through PicGo's existing configuration (PicGo Cloud, GitHub, S3, COS, Qiniu, or any installed uploader plugin), via a `picgo_upload` tool and a `/picgo` command.",
+    "author": "PicGo",
+    "repository": "https://github.com/PicGo/dsh-plugin",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@sakikotgw/pack-agent",
+    "description": "Project .pack.json/.pack.zip into .agent-pack/modpacks/ and expose skills via a workspace allow-list.",
+    "author": "sakikoTGW",
+    "repository": "https://github.com/sakikoTGW/pack-agent",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.4.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@sanqi-normal/dsh-webui-market-plugin",
+    "description": "In-harness plugin market for the dsh web GUI: browse the awesome-dsh-plugin.com catalog and install/uninstall plugins into a profile from Settings → Plugins → Plugin Market.",
+    "author": "Sanqi-normal",
+    "repository": "https://github.com/Sanqi-normal/dsh-webui-market-plugin",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.5.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@steven-wu/dsh-cost-meter",
+    "description": "Per-turn USD cost badge in the Web UI: session total in the header and per-turn cost in each message footer, with a hover breakdown.",
+    "author": "Sttrevens",
+    "repository": "https://github.com/Sttrevens/dsh-cost-meter",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.0-rc.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@tonydua/dsh-web-search-exa",
+    "description": "Zero-config Exa web search provider for the ctx.web seam: anonymous MCP fallback without an API key, plus keyed REST search.",
+    "author": "TonyDua",
+    "repository": "https://github.com/TonyDua/dsh-web-search-exa",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@yejiming/dsh-data-agent",
+    "description": "Let the AI connect to databases and write SQL for you.",
+    "author": "omdsh-dev",
+    "repository": "https://github.com/omdsh-dev/dsh-data-agent",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.0.6": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@yejiming/dsh-gomoku",
+    "description": "Play Gomoku against the AI, or let two AIs battle it out.",
+    "author": "omdsh-dev",
+    "repository": "https://github.com/omdsh-dev/dsh-gomoku",
+    "license": "MIT",
+    "categories": [
+      "fun"
+    ],
+    "versions": {
+      "0.0.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@yun520-1/deepseek-heartflow",
+    "description": "HeartFlow (心虫) AGI layer-1 discriminator gate as a DSH plugin: 47-dimension rule-based text checking (heartflow_check tool) plus automatic output supervision at tools/post-execute, fail-closed when engine missing.",
+    "author": "yun520-1",
+    "repository": "https://github.com/yun520-1/deepseek-heartflow",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.6.8": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@yuquexianzhou/solarized-dsh-theme",
+    "description": "Solarized and Selenized theme plugin: four faithful palettes registered with the DSH Web theme runtime.",
+    "author": "zhijun-dai",
+    "repository": "https://github.com/zhijun-dai/Solarized-dsh-theme",
+    "license": "MIT",
+    "categories": [
+      "theme"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "@zseven-w/dsh-openpencil",
+    "description": "OpenPencil design preview and editing plugin.",
+    "author": "ZSeven-W",
+    "repository": "https://github.com/ZSeven-W/dsh-openpencil",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.0-rc.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "context-vista",
+    "description": "A right-side floating panel and /context command for DeepSeek Harness — a live donut chart of context token usage, allocation, and estimated cost.",
+    "author": "GooodWei",
+    "repository": "https://github.com/GooodWei/context-vista",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "deepseek-harness-wallet",
+    "description": "Multi-provider wallet chip: official DeepSeek balance, per-session cost & tokens, third-party token totals, recharge shortcut, low-balance alerts.",
+    "author": "feibi-mochi",
+    "repository": "https://github.com/feibi-mochi/deepseek-harness-wallet",
+    "license": "MIT",
+    "categories": [
+      "model-provider"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-adb",
+    "description": "ADB device & bench operations for DSH: device discovery, structured logcat (background streaming), apk install, file pull/push, and dumpsys performance snapshots.",
+    "author": "SamXiaBing",
+    "repository": "https://github.com/SamXiaBing/dsh-adb",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.5": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-advisor",
+    "description": "Pair a second model that passively reviews each turn and injects notes.",
+    "author": "btspoony",
+    "repository": "https://github.com/btspoony/dsh-advisor",
+    "license": "MIT",
+    "categories": [
+      "workflow"
+    ],
+    "versions": {
+      "0.1.4": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-agent-relay",
+    "description": "Loopback-first multi-agent message relay: HMAC-authenticated broker plus dsh plugin (relay_send/recv/peers/history), zero-dependency CLI and Python clients, wire protocol v1.0.",
+    "author": "Noelune",
+    "repository": "https://github.com/Noelune/dsh-agent-relay",
+    "license": "MIT",
+    "categories": [
+      "workflow"
+    ],
+    "versions": {
+      "0.3.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-any-background",
+    "description": "A DeepSeek Harness appearance plugin that lets you fully customize the Web UI with a custom theme color, background wallpaper, and fine-grained opacity controls.",
+    "author": "Tkingxiao",
+    "repository": "https://github.com/Tkingxiao/dsh-any-background",
+    "license": "MIT",
+    "categories": [
+      "theme"
+    ],
+    "versions": {
+      "0.1.4": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-approval-llm",
+    "description": "Model-based permission approval: an approval-request answerer backed by a separate reviewer model.",
+    "author": "Letter2025",
+    "repository": "https://github.com/Letter2025/dsh-approval-llm",
+    "license": "MIT",
+    "categories": [
+      "workflow"
+    ],
+    "versions": {
+      "0.1.3": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-assistant-message-forge",
+    "description": "Create/modify/inject test assistant messages and import/repair session.jsonl(.zstd) session logs into new sessions.",
+    "author": "anweat",
+    "repository": "https://github.com/anweat/dsh-assistant-message-forge",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-balance-float",
+    "description": "A floating balance widget for the Web UI: live DeepSeek account balance with manual refresh and a Y/N-confirmed graceful exit.",
+    "author": "x2802490130-prog",
+    "repository": "https://github.com/x2802490130-prog/dsh-balance-float",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "1.0.3": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-balance-meter",
+    "description": "DeepSeek account balance and session cost in the composer dock, with auto-fetched official pricing and peak/off-peak support.",
+    "author": "Ghost011118",
+    "repository": "https://github.com/Ghost011118/dsh-balance-meter",
+    "license": "BSD-3-Clause",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-balance-plugin",
+    "description": "DeepSeek balance and token usage in the web sidebar, with a today/all-time toggle and provider filtering.",
+    "author": "stevenx65",
+    "repository": "https://github.com/stevenx65/dsh-balance-plugin",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.2.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-bash-terminal",
+    "description": "One shell tool for PowerShell / Git Bash / WSL on Windows plus an interactive PTY terminal; the default terminal is chosen by the user in DSH settings.",
+    "author": "MAXeaglet",
+    "repository": "https://github.com/MAXeaglet/dsh-bash-terminal",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.3.14": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-better-sidebar",
+    "description": "Full sidebar workbench with file rendering and editing, terminal, Git, and subagents; third-party plugins can register new tabs.",
+    "author": "omdsh-dev",
+    "repository": "https://github.com/omdsh-dev/DSH-better-sidebar",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.12.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-blender",
+    "description": "Blender 3D production plugin with 30 modeling/reconstruction skills, 13 runtime tools, and 26 deterministic helpers for reference fitting, rendering, validation, animation, and portable export; installable as `dsh-blender`.",
+    "author": "CheshireJCat",
+    "repository": "https://github.com/CheshireJCat/blender",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.2.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-bookmarks",
+    "description": "Bookmark assistant replies with notes and tags; browse every bookmark in one cross-session center and export to Markdown.",
+    "author": "penguin-oo",
+    "repository": "https://github.com/penguin-oo/dsh-bookmarks",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-boot-guard",
+    "description": "Loader-independent startup recovery for DSH Web that detects likely broken plugins, temporarily skips them, and restores only Boot Guard-managed changes.",
+    "author": "SaiSenBox",
+    "repository": "https://github.com/SaiSenBox/dsh-boot-guard",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "1.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-browser",
+    "description": "Chrome sidebar extension that lets DSH operate your browser directly, no vision capabilities required.",
+    "author": "Lum1104",
+    "repository": "https://github.com/Lum1104/dsh-browser",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-builtin-toggles",
+    "description": "Adds a built-in plugin catalog to DSH Web with search, status explanations, and safe toggles for audited UI plugins.",
+    "author": "Starfie1d1272",
+    "repository": "https://github.com/Starfie1d1272/dsh-builtin-toggles",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.3.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-catppuccin",
+    "description": "Catppuccin theme plugin: Latte, Frappé, Macchiato, and Mocha skins for the DSH Web theme runtime.",
+    "author": "zhijun-dai",
+    "repository": "https://github.com/zhijun-dai/Catppuccin-dsh-theme",
+    "license": "MIT",
+    "categories": [
+      "theme"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-chat-import",
+    "description": "Import full-fidelity chat histories from 13 coding agents (Claude Code, Codex, ChatGPT, Cursor, Gemini, opencode, and more) as resumable DeepSeek Harness sessions, with reverse export back to Claude Code.",
+    "author": "Nwflower",
+    "repository": "https://github.com/Nwflower/dsh-chat-import",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.3.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-chat-outline",
+    "description": "Persistent left-hand conversation outline: questions and final replies per turn, keyword filter, one-click jump.",
+    "author": "liliuCourier",
+    "repository": "https://github.com/liliuCourier/dsh-chat-outline",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.9": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-client-auto-continue",
+    "description": "Auto-resumes interrupted DSH Web requests: sends a queued 「继续」 after network, timeout or host-crash failures, with error classification, adaptive backoff, templated continue text and browser notifications.",
+    "author": "HsiangNianian",
+    "repository": "https://github.com/HsiangNianian/dsh-auto-continue",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.5.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-client-ui-theme-xp",
+    "description": "Windows XP Luna desktop for the DSH Web UI: a floating window manager with taskbar and desktop icons, plus the era-accurate Luna skin.",
+    "author": "SamizuHM",
+    "repository": "https://github.com/SamizuHM/dsh-client-ui-theme-xp",
+    "license": "MIT",
+    "categories": [
+      "theme"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-client-ui-writing",
+    "description": "Client-side writing panel for the Web UI: project volumes and stats, corpus library, full-text search, evolution version-chain diffs, and an SVG thread graph, shown only in writing-preset sessions.",
+    "author": "x2802490130-prog",
+    "repository": "https://github.com/x2802490130-prog/dsh-client-ui-writing",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.3.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-codex-auth",
+    "description": "Reuses the Codex CLI ChatGPT login as an `openai-codex` LLM route and adds GPT Auth controls to DSH Web settings.",
+    "author": "suntianc",
+    "repository": "https://github.com/suntianc/dsh-codex-auth",
+    "license": "MIT",
+    "categories": [
+      "model-provider"
+    ],
+    "versions": {
+      "0.2.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-codex-connect",
+    "description": "Connect ChatGPT OAuth and OpenAI Codex models to DeepSeek Harness, with opt-in search and image tools.",
+    "author": "franksong2702",
+    "repository": "https://github.com/franksong2702/dsh-codex-connect",
+    "license": "Apache-2.0",
+    "categories": [
+      "model-provider"
+    ],
+    "versions": {
+      "0.1.0-alpha.4.5": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-codex-tools",
+    "description": "Codex-backed `web_search`, `image_gen`, and `image_vision` tools for DeepSeek Harness, reusing ChatGPT OAuth login state.",
+    "author": "SPYQWER1",
+    "repository": "https://github.com/SPYQWER1/dsh-codex-tools",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "1.0.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-computer-use",
+    "description": "Text-first computer use for DSH: background Chromium control via Playwright/CDP plus accessibility-first macOS control; actions stay pinned to the right process and window without taking the user's pointer, ships a Developer ID signed, notarized Universal 2 DMG.",
+    "author": "ZRui-C",
+    "repository": "https://github.com/ZRui-C/dsh-computer-use",
+    "license": "Apache-2.0",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-context",
+    "description": "Context insight panel: see what the model's context window is made of and how it evolves — composition vs. window size, per-request history, compression/injection events, and per-message token stats.",
+    "author": "bowenliang123",
+    "repository": "https://github.com/bowenliang123/dsh-context",
+    "license": "Apache-2.0",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.7.3": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-continual-evolve",
+    "description": "Continual self-evolution: versioned, auditable, rollback-safe harness state (prompts, memory, skills, subagent specs) refined from session trajectories, with review gates and hot-reloaded skills.",
+    "author": "ZK-Andy",
+    "repository": "https://github.com/ZK-Andy/dsh-continual-evolve",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-cost-balance",
+    "description": "Collapsible iOS-style stats pill under the composer: session cost, DeepSeek account balance, cache-hit rate, and token usage in a frosted panel.",
+    "author": "zoumutou",
+    "repository": "https://github.com/zoumutou/dsh-cost-balance",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-desktop-pet",
+    "description": "A plugin that adds a desktop pet to your DeepSeek Harness, supporting the Codex pet format, you can use hatch-pet or Petdex to add your pets.",
+    "author": "sereinmono",
+    "repository": "https://github.com/sereinmono/dsh-desktop-pet",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-doublecheck",
+    "description": "Engineering-discipline guard: grill the requirements before the first edit, enforce red/green test evidence gates, and audit the delivery with a forked adversary (grill-requirements skill + tool-policy gates).",
+    "author": "PerryLink",
+    "repository": "https://github.com/PerryLink/dsh-doublecheck",
+    "license": "Apache-2.0",
+    "categories": [
+      "workflow"
+    ],
+    "versions": {
+      "0.6.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-emoji",
+    "description": "Automatically add emojis to AI replies.",
+    "author": "hellodigua",
+    "repository": "https://github.com/hellodigua/dsh-emoji",
+    "license": "MIT",
+    "categories": [
+      "fun"
+    ],
+    "versions": {
+      "0.2.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-eval-harness",
+    "description": "Evaluation harness for DSH plugins: YAML cases drive real headless agent runs, assert on tool calls, args, results and token usage, with a baseline gate for CI regression.",
+    "author": "BiBoyang",
+    "repository": "https://github.com/BiBoyang/dsh-eval-harness",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.3.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-exa-mcp",
+    "description": "Mounts the hosted Exa search MCP endpoint (https://mcp.exa.ai/mcp) through the in-box @deepseek-ai/dsh-mcp-client bridge: web_search_exa and web_fetch_exa tools, anonymous on the free tier or with your own EXA_API_KEY.",
+    "author": "MicroHEROX",
+    "repository": "https://github.com/MicroHEROX/dsh-exa-mcp",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-expression",
+    "description": "Meme search, the fun way: describe the vibe, and the agent finds and sends a real meme that actually fits.",
+    "author": "yyh-001",
+    "repository": "https://github.com/yyh-001/dsh-expression",
+    "license": "MIT",
+    "categories": [
+      "fun"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-fail-logger",
+    "description": "Auto-log failed tool calls across native tools, PTC run_code, and inline invocations: dedup and count root causes into a skill so repeated mistakes fade.",
+    "author": "Areium",
+    "repository": "https://github.com/Areium/dsh-fail-logger",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.5.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-file-claim",
+    "description": "File claim/release protection for parallel DSH sessions on the same workspace (heartbeat stale takeover, pending 3-way merge area).",
+    "author": "Nwflower",
+    "repository": "https://github.com/Nwflower/dsh-file-claim",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.1.6": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-file-upload",
+    "description": "Codex-style drag-drop: drag any file into the DSH web GUI, it lands in ~/.dsh-dropbox, and the path is inserted into the composer as a whole blue chip.",
+    "author": "GLFzr",
+    "repository": "https://github.com/GLFzr/dsh-drop-file-to-path",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.3.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-find-plugin",
+    "description": "Find plugins without leaving the agent: search this curated registry by keyword or category, with ready-to-run install commands.",
+    "author": "awesome-dsh-plugin",
+    "repository": "https://github.com/awesome-dsh-plugin/dsh-find-plugin",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.3.6": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-global-rules",
+    "description": "Edit the global ~/.dsh/AGENTS.md rules from the web settings panel, live on save.",
+    "author": "badai147",
+    "repository": "https://github.com/badai147/dsh-global-rules",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-guard",
+    "description": "A development safety kit: rolling config snapshots, automatic rollback on plugin failures, boot-failure rescue, and an in-settings management panel.",
+    "author": "x2802490130-prog",
+    "repository": "https://github.com/x2802490130-prog/dsh-guard",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "1.0.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-hdc-bridge",
+    "description": "HarmonyOS device bridge: hdc screenshot/install/log/crash/UI automation loop with read_image, official-first versioned API knowledge (SDK .d.ts + offline bundled docs), and a DevEco CLI build/sign/lint lane.",
+    "author": "1na-ko",
+    "repository": "https://github.com/1na-ko/dsh-hdc-bridge",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.6.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-im-hub",
+    "description": "Multi-platform IM gateway for DSH: Feishu (Lark) WebSocket long connection (no public URL), WeCom AES-encrypted callbacks, and Telegram long polling — per-chat agent sessions, whitelist access, and a visual settings card in the web GUI.",
+    "author": "ThreeBody6666",
+    "repository": "https://github.com/ThreeBody6666/dsh-im-hub",
+    "license": "MIT",
+    "categories": [
+      "notification"
+    ],
+    "versions": {
+      "0.2.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-interconnect",
+    "description": "Cross-instance message and event handoff between DSH instances via an interconnect server.",
+    "author": "Chinesezjc",
+    "repository": "https://github.com/Chinesezjc/dsh-interconnect",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.2.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-kimi-webbridge",
+    "description": "Drive the user's real browser through the local Kimi WebBridge daemon: navigate, find-tab, snapshot, click, fill, evaluate, CDP, screenshot, network, upload, PDF export and tab-management tools that reuse existing login sessions.",
+    "author": "MicroHEROX",
+    "repository": "https://github.com/MicroHEROX/dsh-Kimi-WebBridge",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-koboldcpp-hands",
+    "description": "Hands repetitive text and vision labor (OCR, image analysis, comparison) to a local KoboldCpp (llama.cpp) server through koboldcpp_run and koboldcpp_vision tools, with on-demand server lifecycle management.",
+    "author": "MicroHEROX",
+    "repository": "https://github.com/MicroHEROX/dsh-koboldcpp-hands",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-lan-access",
+    "description": "LAN access for the Web GUI: 0.0.0.0 bind plus a crypto.randomUUID polyfill for non-secure (LAN HTTP) contexts.",
+    "author": "Leon0555",
+    "repository": "https://github.com/Leon0555/dsh-lan-access",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-lan-pass",
+    "description": "A LAN password gate for the Web UI: phones and tablets on the same network log in with a shared key and see the same sessions in real time, with a built-in randomUUID polyfill for plain-HTTP origins.",
+    "author": "x2802490130-prog",
+    "repository": "https://github.com/x2802490130-prog/dsh-lan-pass",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "1.0.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-lark-bridge",
+    "description": "Bidirectional Lark/Feishu controller for DeepSeek Harness with project and session routing, interactive cards, approvals, attachments, and task controls.",
+    "author": "imetn",
+    "repository": "https://github.com/imetn/dsh-lark-bridge",
+    "license": "MIT",
+    "categories": [
+      "notification"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-llm-fallbacks",
+    "description": "Role-based LLM retry & fallback strategies.",
+    "author": "btspoony",
+    "repository": "https://github.com/btspoony/dsh-llm-fallbacks",
+    "categories": [
+      "model-provider"
+    ],
+    "versions": {
+      "0.1.5": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-llm-vision-bridge",
+    "description": "Native LLM-provider vision bridge: images pasted in the chat are described by a vision model (Qwen3-VL via pi-ai/llama.cpp) and the text description is fed to text-only DeepSeek for the reply — image admission, routing and compaction all run through harness-native mechanisms, with an LRU description cache and 503 retry.",
+    "author": "Einskyle",
+    "repository": "https://github.com/Einskyle/dsh-llm-vision-bridge",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-lorebookmd",
+    "description": "Import SillyTavern/TavernAI character cards and world books, save them as local Markdown lore documents, and generate novel prose from your prompts with the world settings as reference.",
+    "author": "609476965",
+    "repository": "https://github.com/609476965/dsh-LorebookMD",
+    "license": "MIT",
+    "categories": [
+      "fun"
+    ],
+    "versions": {
+      "1.0.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-mcp-bridge",
+    "description": "Curated MCP server bundle: one install brings demo, memory, filesystem, GitHub, Playwright and remote HTTP MCP servers, plus a connectivity verifier tool and CI checks.",
+    "author": "Edge-Echo",
+    "repository": "https://github.com/Edge-Echo/dsh-mcp-bridge",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.3": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-mcp-panel",
+    "description": "Read-only runtime management panel for the official DSH MCP client: connection status, registered tools, errors, and reconnect counts through the /mcp command and a Settings tab, with sanitized display and enable/disable patch suggestions.",
+    "author": "PerryLink",
+    "repository": "https://github.com/PerryLink/dsh-mcp-panel",
+    "license": "Apache-2.0",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.3.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-memento",
+    "description": "Bounded, layered, approval-gated, auditable cross-session memory: a typed `ctx.memory` seam with a zero-dependency SQLite provider, a `memory` tool, and frozen snapshot injection; every write passes the approval gate and stays reconstructable from the session log.",
+    "author": "PerryLink",
+    "repository": "https://github.com/PerryLink/dsh-memento",
+    "license": "Apache-2.0",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.3.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-memory",
+    "description": "Long-term memory injected at session start: preferences/facts/summaries/knowledge in global and per-project scopes, budgeted recall via `agent/pre-step`, durable JSON store.",
+    "author": "yangyongzhen",
+    "repository": "https://github.com/yangyongzhen/dsh-memory",
+    "license": "MIT",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-memory-gate",
+    "description": "Bounded local memory with CBDC authority gating: SQLite + FTS5 claims, scoped recall with explainable use/verify/ignore decisions and a full audit trail, /memory commands, ≤3-claim/1200-char injection per call, no extra model call.",
+    "author": "GIT121995",
+    "repository": "https://github.com/GIT121995/dsh-memory-gate",
+    "license": "MIT",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.8.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-memory-vault",
+    "description": "Cross-session memory vault: remember / recall / forget tools, per-turn prompt injection, and a settings-page entry browser.",
+    "author": "flymysql",
+    "repository": "https://github.com/flymysql/dsh-memory",
+    "license": "MIT",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.1.5": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-message-edit",
+    "description": "Branch-based message editing, reroll, retry, and a version timeline.",
+    "author": "Moeblack",
+    "repository": "https://github.com/Moeblack/dsh-message-edit",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.2.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-milestone",
+    "description": "Right-side dot-timeline rail: jump between user messages.",
+    "author": "SnowCrescenter-tech",
+    "repository": "https://github.com/SnowCrescenter-tech/dsh-milestone",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.6.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-mnemon",
+    "description": "Cross-agent, local-first persistent memory plugin for DeepSeek Harness (DSH), powered by Mnemon. It shares long-term memory across Mnemon-enabled agents and adds runtime memory, searchable project documents, semantic recall, knowledge graph, and a Sidebar UI.",
+    "author": "omdsh-dev",
+    "repository": "https://github.com/omdsh-dev/dsh-mnemon",
+    "license": "MIT",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.1.4": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-model-failover",
+    "description": "Two-level model circuit breaker with failover: trip a model or a whole provider after repeated request failures and route the next request to a configured fallback.",
+    "author": "Letter2025",
+    "repository": "https://github.com/Letter2025/dsh-model-failover",
+    "license": "MIT",
+    "categories": [
+      "workflow"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-movein",
+    "description": "Move a whole Claude Code setup into DSH. Skills, MCP servers, hooks, subagents and permission rules, with a dry-run moving estimate and a migration diff report; installs as a plugin exposing a movein_from_claude_code tool so the agent can do the move for you.",
+    "author": "sjh9714",
+    "repository": "https://github.com/sjh9714/dsh-movein",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.4.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-notifier",
+    "description": "Unified notification push for DSH: one minimal notify() API with 8 channel adapters (Telegram / DingTalk / Feishu / WxPusher / PushPlus / ServerChan / Bark / webhook), auto session-event push on turn-end, approval and error, plus an agent-callable notify tool; zero runtime deps.",
+    "author": "THEWOLFWALKER",
+    "repository": "https://github.com/THEWOLFWALKER/dsh-notifier",
+    "license": "MIT",
+    "categories": [
+      "notification"
+    ],
+    "versions": {
+      "0.3.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-notify",
+    "description": "Task-completion notifications via ServerChan / DingTalk / Feishu / generic webhooks.",
+    "author": "yangyongzhen",
+    "repository": "https://github.com/yangyongzhen/dsh-notify",
+    "license": "MIT",
+    "categories": [
+      "notification"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-notify",
+    "description": "System-level desktop notifications: turn-completion and workflow-end banners, plus a modal alert when an approval is needed (macOS osascript / Linux notify-send).",
+    "author": "zhengjy01",
+    "repository": "https://github.com/zhengjy01/dsh-notify",
+    "license": "MIT",
+    "categories": [
+      "notification"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-ocgo-usage",
+    "description": "OpenCode Go subscription usage (rolling/weekly/monthly windows with reset countdowns) in the composer dock, with a built-in credential editor.",
+    "author": "v587d",
+    "repository": "https://github.com/v587d/dsh-opencode-go-usage",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-outline",
+    "description": "Real-time outline panel for the DSH Web session page: user questions plus a Markdown heading tree (H1–H6) that updates live during streaming, with click-to-locate highlighting, expand-depth control, search, and per-session favorites.",
+    "author": "urzeye",
+    "repository": "https://github.com/urzeye/dsh-outline",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-overleaf",
+    "description": "Connect multiple Overleaf projects to DSH through OverleafMCP for browsing, analysis, and Git-based file updates.",
+    "author": "fly233338",
+    "repository": "https://github.com/fly233338/dsh-overleaf",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-passwords",
+    "description": "Login gateway for the DSH web UI: password door with first-run setup, bcrypt + at-rest encryption (AES-256-GCM/HMAC), brute-force lockout, audit log, TLS 1.2+ with 80→443 redirect, CSRF, anti-framing.",
+    "author": "slywalker2006",
+    "repository": "https://github.com/slywalker2006/dsh-passwords",
+    "license": "BSD-3-Clause",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "2.3.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-git-workflow",
+    "description": "First-class Git tools for the model: status / diff / log / commit / branch with validated messages and paths - no bare-shell git calls.",
+    "author": "truelove-dreamer",
+    "repository": "https://github.com/truelove-dreamer/dsh-plugin-git-workflow",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-hooks",
+    "description": "Claude-Code-style lifecycle hooks: configured shell commands run before/after model tool calls with a JSON payload on stdin; a non-zero pre-tool exit blocks the call.",
+    "author": "truelove-dreamer",
+    "repository": "https://github.com/truelove-dreamer/dsh-plugin-hooks",
+    "license": "MIT",
+    "categories": [
+      "workflow"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-llm-balance",
+    "description": "Draggable floating card showing the balance/quota of your most recently used providers (DeepSeek/Moonshot/Kimi For Coding): auto-discovery, color-coded tiers, live refresh.",
+    "author": "FengHuoLinShan",
+    "repository": "https://github.com/FengHuoLinShan/dsh-plugin-llm-balance",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.2.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-manager",
+    "description": "The `dsh pm` plugin manager: multi-source search (awesome list + GitHub + npm), install/remove/update per profile, and a doctor audit of manifests, bundle patches, and version drift.",
+    "author": "Jesse-njx",
+    "repository": "https://github.com/Jesse-njx/dsh-plugin-manager",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-manager",
+    "description": "GUI in the DSH settings panel: toggle/delete MCP servers, browse and trash skills, and list built-in plugin packages — hot-applied without restart.",
+    "author": "liqichen",
+    "repository": "https://github.com/liqichen/dsh-plugin-manager",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-notify",
+    "description": "Notification outbox: agent proactively notifies via toast / Chinese TTS voice / sound effects (explosion, victory, alarm), 60s confirmation window voice-calls you back, volume boost, settings panel.",
+    "author": "huguangyu666",
+    "repository": "https://github.com/huguangyu666/dsh-plugin-notify",
+    "license": "MIT",
+    "categories": [
+      "notification"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-notify-sound",
+    "description": "Per-workspace completion ringtones plus attention sounds for approval, question, plan-review, goal-blocked, and task-failure events, with built-in synth, voice (TTS), and custom audio.",
+    "author": "ldchaowin",
+    "repository": "https://github.com/ldchaowin/dsh-plugin-notify-sound",
+    "license": "MIT",
+    "categories": [
+      "notification"
+    ],
+    "versions": {
+      "1.0.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-recall",
+    "description": "Cross-session memory for the model: full-text search all past sessions (SQLite FTS5 via ctx.sessionQuery) and bring the strongest matching excerpts back into the current context.",
+    "author": "truelove-dreamer",
+    "repository": "https://github.com/truelove-dreamer/dsh-plugin-recall",
+    "license": "MIT",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-session-import",
+    "description": "Import claude-code / codex / reasonix / zcode chat history into dsh sessions: workspace binding, tool calls preserved, oversized-session protection, zcode compaction restore.",
+    "author": "huguangyu666",
+    "repository": "https://github.com/huguangyu666/dsh-plugin-session-import",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-solo-thinking",
+    "description": "Visual branch brainstorming that creates an isolated Session for each direction, automates parent, sibling, checkpoint, and return Handoffs, and provides a full tree tab with an optional Better Sidebar view.",
+    "author": "fredalxin",
+    "repository": "https://github.com/fredalxin/dsh-solo-thinking",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.1.18": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-terminal",
+    "description": "Bottom multi-tab terminal panel (node-pty + xterm.js) pinned to the viewport bottom, always below the input box.",
+    "author": "siberiah2o",
+    "repository": "https://github.com/siberiah2o/dsh-plugin-terminal",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.11": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-vetting",
+    "description": "Heuristic vetting of installed third-party plugins: static scan for exfiltration, credential access, obfuscation, and persistence patterns, plus an optional runtime subprocess tripwire.",
+    "author": "truelove-dreamer",
+    "repository": "https://github.com/truelove-dreamer/dsh-plugin-vetting",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.5.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-plugin-writing-guard",
+    "description": "AI paper-writing style guard: scans manuscripts for revision-process residue, defensive writing, and AI-writing tells (em-dash abuse, not-X-but-Y, LLM overused words, rule of three); writing_audit + writing_rules tools with auto-audit on paper file writes.",
+    "author": "xmutfyh",
+    "repository": "https://github.com/xmutfyh/dsh-plugin-writing-guard",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.5.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-pomodoro",
+    "description": "Pomodoro focus-and-break timer for DSH Web with configurable cycles, a draggable mini panel, and in-app, sound, and browser notifications.",
+    "author": "causebefore",
+    "repository": "https://github.com/causebefore/dsh-pomodoro",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.2.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-prompt-stash",
+    "description": "Local, per-session LIFO prompt stash for temporarily setting aside unfinished composer text and safely restoring it later.",
+    "author": "Wine-Red",
+    "repository": "https://github.com/Wine-Red/dsh-prompt-stash",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.2.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-recommend",
+    "description": "Transparent rankings and recommendations for the DSH plugin ecosystem: daily auto-fetched topic data, an open scoring model, and rank/search/recommend tools with a settings-page leaderboard.",
+    "author": "zp-home",
+    "repository": "https://github.com/zp-home/dsh-recommend",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.2.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-remote",
+    "description": "Multi-machine remote workspace: manage many SSH hosts, pick a local or remote workspace in the native Add-workspace flow (system folder chooser / local path / remote dir browse), mirror a remote workspace to a real local folder, and operate it with rw_* tools. The picker is a centered modal that opens on the local tab and auto-fills `/` for remote paths, live-completing each directory level.",
+    "author": "flymysql",
+    "repository": "https://github.com/flymysql/dsh-remote",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.5.5": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-restart",
+    "description": "Restart DSH: configurable restart method (Node native / legacy PowerShell), post-restart continue prompt, optional watchdog auto-relaunch.",
+    "author": "anweat",
+    "repository": "https://github.com/anweat/dsh-restart",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-rigorquant",
+    "description": "RigorQuant preset + skill pack: unattended walled multi-agent research for empirical and computational mathematics (economics, finance, portfolio), with a four-part pre-implementation check battery and a jacobian/Lean escalation lane.",
+    "author": "linxichen",
+    "repository": "https://github.com/linxichen/dsh-rigorquant",
+    "license": "MIT",
+    "categories": [
+      "skill"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-s1",
+    "description": "Native Search1API (s1) web research tools: search, news, page crawling, sitemap discovery, and trending topics as first-class `s1_*` tools, with a bundled s1 skill.",
+    "author": "superagents-lab",
+    "repository": "https://github.com/superagents-lab/dsh-s1",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-science",
+    "description": "Claude Science-style research workbench: ReAct research-loop engine (research_* tools), versioned artifacts with provenance (artifact_* tools), and 10 science skills for genomics/pathogens/bioinformatics.",
+    "author": "biociao",
+    "repository": "https://github.com/biociao/dsh-science",
+    "license": "MIT",
+    "categories": [
+      "workflow"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-session-link",
+    "description": "Copy and open `dsh://` session deep links, or paste them into another conversation to inject a bounded, read-only snapshot of the referenced session.",
+    "author": "PwnKY",
+    "repository": "https://github.com/PwnKY/dsh-session-link",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.1.4": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-share",
+    "description": "Share your conversations with one click.",
+    "author": "hellodigua",
+    "repository": "https://github.com/hellodigua/dsh-share",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.3.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-shield",
+    "description": "A hands-off safety net: directories the agent deletes go to a trash folder first and symlinks are never followed, with zero approvals.",
+    "author": "x2802490130-prog",
+    "repository": "https://github.com/x2802490130-prog/dsh-shield",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "1.0.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-side-chat",
+    "description": "Select part of a conversation and ask about it in a right-side side chat; bring AI replies back to the main chat directly or as a summary.",
+    "author": "heartmove",
+    "repository": "https://github.com/heartmove/dsh-side-chat",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-spend",
+    "description": "Token usage and estimated spend for the dsh web UI: floating panel with per-model, per-day, and per-session stats.",
+    "author": "nonewind",
+    "repository": "https://github.com/nonewind/dsh-spend",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.4.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-stock-watch",
+    "description": "A-share watchlist real-time market monitoring plugin: a collapsible popup in the top-right corner of the DeepSeek Harness (DSH) web interface for real-time quote monitoring, group switching, intraday and candlestick (K-line) charts, and buy/sell target price settings.",
+    "author": "Awu12277",
+    "repository": "https://github.com/Awu12277/dsh-stock-watch",
+    "license": "MIT",
+    "categories": [
+      "fun"
+    ],
+    "versions": {
+      "1.0.5": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-store",
+    "description": "Plugin store: npm authoritative catalog + awesome curated list (550+ plugins, 11 categories), dsh-field quality verification, official `dsh plugin add/remove` one-click install, sidebar + settings entry.",
+    "author": "huguangyu666",
+    "repository": "https://github.com/huguangyu666/dsh-store",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.5.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-taskswarm",
+    "description": "DSH port of TaskPlane: dependency-ordered waves run in parallel git-worktree lanes, with task packets, cross-model review, and crash recovery.",
+    "author": "february2015",
+    "repository": "https://github.com/february2015/dsh-taskswarm",
+    "license": "MIT",
+    "categories": [
+      "workflow"
+    ],
+    "versions": {
+      "0.2.22": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-telemetry-redactor",
+    "description": "Redacts supported secret patterns from the `session-telemetry/record` export copy before configured telemetry backends receive it.",
+    "author": "030611",
+    "repository": "https://github.com/030611/dsh-telemetry-redactor",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-theme-plugin",
+    "description": "Theme studio for the DSH Web GUI: five built-in presets plus fully customizable light/dark palettes (accent, background, foreground, UI and code fonts, translucent sidebar, contrast), hot-swapped instantly and persisted in localStorage.",
+    "author": "BeiZi6",
+    "repository": "https://github.com/BeiZi6/dsh-theme-plugin",
+    "license": "MIT",
+    "categories": [
+      "theme"
+    ],
+    "versions": {
+      "0.3.3": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-token-usage",
+    "description": "Per-request model token usage tracked to per-day JSONL files, with a stats page in Web settings: daily trend chart, per-model breakdown, and date/model filters.",
+    "author": "LaoYueHanNi",
+    "repository": "https://github.com/LaoYueHanNi/dsh-token-usage",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-token-usage",
+    "description": "Persistent per-session Token usage records and a settings dashboard with provider/model breakdowns and a 52-week activity heatmap.",
+    "author": "LeemanCheung",
+    "repository": "https://github.com/LeemanCheung/dsh-token-usage",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-tool-approval",
+    "description": "Manual approval mode (\"Manual Mode\" / \"Ask Mode\").",
+    "author": "ilharp",
+    "repository": "https://github.com/ilharp/dsh-tool-approval",
+    "license": "BSD-3-Clause",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-tool-search",
+    "description": "Hermes-style tool search & slimming: progressive disclosure, semantic search, describe, and call long-tail tools on demand while core tools stay eager.",
+    "author": "Letter2025",
+    "repository": "https://github.com/Letter2025/dsh-tool-search",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.3": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-tool-writing",
+    "description": "A web-novel writing engine for DeepSeek Harness: parallel drafting, outlining and brainstorming with a separate DeepSeek key, lore and foreshadowing management, semantic vector retrieval, a corpus library, usage ledger, mechanical proofreading, and a local serialization plan.",
+    "author": "x2802490130-prog",
+    "repository": "https://github.com/x2802490130-prog/dsh-tool-writing",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.3.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-trio",
+    "description": "Browser automation (Playwright) with a live view, an MCP server exposing DSH agents to any MCP client, and GitHub issue/PR/webhook review tools.",
+    "author": "huey1in",
+    "repository": "https://github.com/huey1in/trio",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "1.4.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-unified-agent-memory",
+    "description": "One shared Obsidian vault for every agent: dependency-free Python core (search/promote/adjudicate/forget), vault template, dsh plugin (memory_search/show/submit/status).",
+    "author": "Noelune",
+    "repository": "https://github.com/Noelune/unified-agent-memory",
+    "license": "MIT",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.2.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-unsloth-hands",
+    "description": "Hands repetitive text and vision labor (OCR, image analysis, comparison) to a locally running Unsloth Desktop (Unsloth Studio) server through unsloth_run and unsloth_vision tools; pure HTTP client, never spawns or owns processes.",
+    "author": "MicroHEROX",
+    "repository": "https://github.com/MicroHEROX/dsh-unsloth-hands",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-us-stocks",
+    "description": "US stock quotes, price history, financial statements, analyst consensus and news via yahoo-finance2.",
+    "author": "Realyujie",
+    "repository": "https://github.com/Realyujie/dsh-us-stocks",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-usage-chart",
+    "description": "Token, cost, and balance dashboard under the composer: live indicator plus zero-dependency SVG charts for per-turn usage, estimated cost, and DeepSeek account balance.",
+    "author": "Max-Samson",
+    "repository": "https://github.com/Max-Samson/dsh-usage-chart",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "1.0.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-usage-meter",
+    "description": "Settings-page usage dashboard: per-provider/model token summary across all sessions, with today/7-day/30-day CSS-bar trends and a cache-hit rate.",
+    "author": "V-dev-388",
+    "repository": "https://github.com/V-dev-388/dsh-usage-meter",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-usage-stats",
+    "description": "GitHub-style usage heatmap dashboard: per-workspace turn counts and token spend (with cache-hit rate), DeepSeek account balance, and workspace aliases.",
+    "author": "Make0209",
+    "repository": "https://github.com/Make0209/dsh-usage-stats",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.15": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-usage-stats",
+    "description": "Multi-provider usage dashboard with provider/model token breakdowns, calendar drill-downs, account balances, and OpenCode Go / Z.ai subscription quota tracking.",
+    "author": "Ychris12138",
+    "repository": "https://github.com/Ychris12138/dsh-usage-stats",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.1.15": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-verification-receipt",
+    "description": "Writes local JSONL summaries of per-turn tool counts and coarse verification signals without storing prompts, tool arguments, or result text.",
+    "author": "030611",
+    "repository": "https://github.com/030611/dsh-verification-receipt",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-vision-proxy",
+    "description": "DeepSeek brain + automatic image transcription: attach images in the GUI and each one is transcribed to text via any OpenAI-compatible VLM before reaching the text-only DeepSeek — a keyed fast path (default qwen3.7-flash; DashScope/Zhipu/OpenRouter or any OpenAI-compatible endpoint) with your own key, or local Ollama auto-detected with zero config.",
+    "author": "Flyvhidbwo",
+    "repository": "https://github.com/Flyvhidbwo/dsh-vision-proxy",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.2.3": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-vision-recognizer",
+    "description": "Vision provider route that transcribes attached images to text through a configurable model (15+ OpenAI-compatible and Anthropic vendors) while DeepSeek keeps answering.",
+    "author": "kaixinbaba",
+    "repository": "https://github.com/kaixinbaba/dsh-vision-recognizer",
+    "license": "MIT",
+    "categories": [
+      "model-provider"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-vision-router",
+    "description": "Free vision for text-only agents: built-in keyless vision chain plus pixel tools (Q&A, grounding, crop, pixel diff, colors, OCR, SVG trace, cutout, screenshots); paste an image to use it.",
+    "author": "ysr666",
+    "repository": "https://github.com/ysr666/dsh-vision-router",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "1.2.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-voice-webspeech",
+    "description": "Browser Web Speech API voice input: zero server, zero keys, zero model downloads (Edge=Azure, Chrome=Google speech).",
+    "author": "anweat",
+    "repository": "https://github.com/anweat/dsh-voice-webspeech",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-web-attention-badge",
+    "description": "Attention reminders: frame badge, tab-title count, and a status-colored whale favicon for sessions waiting for input or finished unopened.",
+    "author": "Luaphes",
+    "repository": "https://github.com/Luaphes/dsh-web-attention-badge",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.3.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-web-lan-access",
+    "description": "LAN/remote access for the Web UI: injects a crypto.randomUUID polyfill on plain-HTTP origins so the frontend survives LAN or Tailscale IP direct links.",
+    "author": "AcidGr",
+    "repository": "https://github.com/AcidGr/dsh-web-lan-access",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "1.0.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-web-mobile-fix",
+    "description": "Mobile layout fixes for the Web UI on narrow screens: full-screen settings panel, one-row plugin nav, full-screen sidebar, centered popups, icon-only session-log button.",
+    "author": "AcidGr",
+    "repository": "https://github.com/AcidGr/dsh-web-mobile-fix",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "1.0.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-web-preview-panel",
+    "description": "Side web-preview panel: local static hosting, Markdown/code/image preview, one-click run of non-static projects (Cargo/npm/Go/Python) with live logs, web element mark & annotate, and link-click takeover into the side panel.",
+    "author": "zoumutou",
+    "repository": "https://github.com/zoumutou/dsh-web-preview",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.2.4": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-web-search-pro",
+    "description": "Persistent enhanced web search: multi-engine routing (DeepSeek/Exa/DDG/Bing/Jina + GitHub/Bilibili/YouTube/V2EX/Xiaohongshu/Twitter/Reddit/RSS), SQLite+LRU cache, userscript-style extraction, Playwright rendering.",
+    "author": "anweat",
+    "repository": "https://github.com/anweat/dsh-web-search-pro",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-webui-auth",
+    "description": "WebUI authentication enforced at the HTTP/transport layer: four-layer login gate (resources, plugin bundles, /api, WebSocket), server-side sessions with HttpOnly cookies.",
+    "author": "Yuuz12",
+    "repository": "https://github.com/Yuuz12/dsh-webui-auth",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.2.3": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-writing-remote",
+    "description": "Host-side Typert remote for dsh-tool-writing: serves project volumes, chapter status, corpus library, full-text search, evolution entries, and thread-graph data to the client writing panel.",
+    "author": "x2802490130-prog",
+    "repository": "https://github.com/x2802490130-prog/dsh-writing-remote",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.3.1": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dsh-wsl-workspace",
+    "description": "Add a WSL workspace from the web GUI without needing to install dsh or related tools again inside WSL. Bash commands and file read/write operations run within the local WSL distribution on the host machine, while Windows files remain accessible.",
+    "author": "6Mikao9",
+    "repository": "https://github.com/6Mikao9/dsh-wsl-workspace",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.2.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "dshmarket",
+    "description": "The plugin market inside DSH: a Settings page to browse and search the full community catalog by category, with confirmed one-click installs and an installed-plugins view.",
+    "author": "dsh-market",
+    "repository": "https://github.com/dsh-market/dsh-market",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "1.5.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "meow-memory",
+    "description": "Project-scoped cross-session memory: PROJECT.md snapshot injected into the first user message, a memory_remember tool, and auto-reflection after ReAct tasks; each project keeps its own memory file.",
+    "author": "Phant0Meow",
+    "repository": "https://github.com/Phant0Meow/dsh-memory-meow",
+    "license": "MIT",
+    "categories": [
+      "memory"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "noatmark-dsh-plugin",
+    "description": "Text hygiene as a dsh plugin: sanitize untrusted text, scan invisible characters, clean LLM formatting, and escape CSV formula injection.",
+    "author": "ylwl1997",
+    "repository": "https://github.com/ylwl1997/noatmark-dsh-plugin",
+    "license": "MIT",
+    "categories": [
+      "tool"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "qiushi-dsh-evidence-audit",
+    "description": "Appends local hash-chained JSONL receipts for tool results and session events without storing prompts, tool arguments, result text, or raw session IDs.",
+    "author": "030611",
+    "repository": "https://github.com/030611/qiushi-dsh-evidence-audit",
+    "license": "MIT",
+    "categories": [
+      "dev"
+    ],
+    "versions": {
+      "0.1.0": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "reasoning-slider",
+    "description": "Codex-style reasoning-effort slider embedded in the model selector.",
+    "author": "qjcnmd",
+    "repository": "https://github.com/qjcnmd/dsh-reasoning-slider",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "0.0.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "task-passport",
+    "description": "Carry durable task state across DeepSeek Harness, WorkBuddy, Claude Code and Codex with machine-readable checkpoints and optimistic locking.",
+    "author": "dongsheng123132",
+    "repository": "https://github.com/dongsheng123132/task-passport",
+    "license": "MIT",
+    "categories": [
+      "session"
+    ],
+    "versions": {
+      "0.2.2": ">=0.1.0-rc.5"
+    }
+  },
+  {
+    "name": "widget-dock",
+    "description": "Draggable workbench of mini-cards (API balance, token usage, session stats, goal, cost) on the blank areas beside the conversation, with size tiers and official DeepSeek pricing.",
+    "author": "MorGogh",
+    "repository": "https://github.com/MorGogh/widget-dock",
+    "license": "MIT",
+    "categories": [
+      "ui"
+    ],
+    "versions": {
+      "1.0.2": ">=0.1.0-rc.5"
+    }
+  }
+]
